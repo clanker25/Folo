@@ -1,0 +1,28 @@
+{
+  "extends": "@electron-toolkit/tsconfig/tsconfig.web.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "moduleResolution": "Bundler",
+    "target": "ES2022",
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "strict": false,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": false,
+    "noImplicitReturns": true,
+    "noEmit": true,
+    "skipLibCheck": false,
+    "types": [
+      "vite/client",
+      "vite-plugin-pwa/client",
+      "@follow/types/global",
+      "@follow/types/react"
+    ],
+    "paths": {
+      "~/*": ["./src/*"],
+      "@pkg": ["../../package.json"],
+      "@locales/*": ["../../../../locales/*"]
+    }
+  },
+  "references": [{ "path": "../main" }]
+}

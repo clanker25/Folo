@@ -1,0 +1,20 @@
+{
+  "extends": "@electron-toolkit/tsconfig/tsconfig.node.json",
+  "compilerOptions": {
+    "composite": false,
+    "outDir": "dist",
+    "types": ["electron-vite/node", "@follow/types/vite", "@follow/types/global"],
+    "moduleResolution": "Bundler",
+    "noImplicitReturns": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "experimentalDecorators": false,
+    "paths": {
+      "@pkg": ["../../package.json"],
+      "@locales/*": ["../../../../locales/*"],
+      "~/*": ["./src/*"]
+    }
+  }
+}
